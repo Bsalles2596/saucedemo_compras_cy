@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="8.142" tests="2" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-05-14T01:22:06" tests="0" file="cypress\e2e\carrinho_itens_erro.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Carrinho" timestamp="2026-05-14T01:22:06" tests="2" time="8.141" failures="0">
+    <testcase name="Carrinho Adicionar produto ao carrinho com sucesso" time="3.412" classname="Adicionar produto ao carrinho com sucesso">
+    </testcase>
+    <testcase name="Carrinho Remover produto do carrinho com sucesso" time="2.428" classname="Remover produto do carrinho com sucesso">
+    </testcase>
+  </testsuite>
+</testsuites>

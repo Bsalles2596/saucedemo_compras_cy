@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="0.387" tests="1" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-05-14T01:22:04" tests="0" file="cypress\e2e\carrinho_itens.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Carrinho de Compras" timestamp="2026-05-14T01:22:04" tests="1" time="0.384" failures="1">
+    <testcase name="Carrinho de Compras Adicionar itens no carrinho de compras com sucesso" time="0.000" classname="Adicionar itens no carrinho de compras com sucesso">
+      <failure message="Cypress detected you registered a(n) `beforeEach` hook while a test was running (possibly a hook nested inside another hook). All hooks must be registered before a test begins executing.
+
+Move the `beforeEach` into a suite callback or the global scope." type="CypressError"><![CDATA[CypressError: Cypress detected you registered a(n) `beforeEach` hook while a test was running (possibly a hook nested inside another hook). All hooks must be registered before a test begins executing.
+
+Move the `beforeEach` into a suite callback or the global scope.
+    at cypressErr (http://localhost:51467/__cypress/runner/cypress_runner.js:78521:18)
+    at Object.errByPath (http://localhost:51467/__cypress/runner/cypress_runner.js:78579:10)
+    at Suite._createHook (http://localhost:51467/__cypress/runner/cypress_runner.js:154121:76)
+    at Suite.beforeEach (http://localhost:51467/__cypress/runner/cypress_runner.js:166388:19)
+    at Suite.<computed> [as beforeEach] (http://localhost:51467/__cypress/runner/cypress_runner.js:154129:23)
+    at beforeEach (http://localhost:51467/__cypress/runner/cypress_runner.js:169958:17)
+    at Context.eval (webpack://login_mellro_admin/./cypress/e2e/carrinho_itens.cy.js:4:8)
+From Your Spec Code:
+    at Context.eval (webpack://login_mellro_admin/./cypress/e2e/carrinho_itens.cy.js:4:8)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>
